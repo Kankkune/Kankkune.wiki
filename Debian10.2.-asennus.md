@@ -22,6 +22,7 @@ sudo apt -y install task-kde-desktop
 VMWare Tools -asennus ei onnistu Debian 10.2 versioon puuttuvien kirjastojen takia. Tästä syystä asennettiin open VM Tools.
 
 ```
+su
 apt-get install open-vm-tools
 ```
 
@@ -29,5 +30,34 @@ apt-get install open-vm-tools
 Koneeseen asennettiin PostgreSQL verio 11 jakelun virallisesta repositoriosta.
 
 ```
+su
 apt-get install postgresql-11
 ```
+
+## PgAdmin4 asennus
+
+PgAdmin4:n asennusta varten tuli asentaa asentaa sertifikaatti seuraavalla tavalla:
+
+```
+su
+apt-get install curl ca-certificates gnupg
+curl https://www.postgresql.org/media/keys/ACCC4CF8.asc | apt-key add -
+nano /etc/apt/sources.list.d/pgdg.list
+```
+Tämän jälkeen seuraavan vaiheen onnistumiseksi, tuli suorittaa seuraavat komennot:
+
+```
+su
+apt-get update
+apt-get install pgadmin4  pgadmin4-apache2
+```
+
+pgAdmin4 sähköpostiksi määritettiin postgres@localhost
+
+## PgAdmin4 salasanan määritteleminen
+
+PgAdmin4:n salasana jouduttiin määrittelemään asennuksen jälkeen seuraavalla tavalla :
+```
+su
+sudo su - postgres
+psgl -c "alter user postgres with password 'StrongPassword'"
