@@ -62,9 +62,9 @@ apt-get install pgadmin4  pgadmin4-apache2
 
 pgAdmin4 sähköpostiksi määritettiin postgres@localhost
 
-## PgAdmin4 salasanan määritteleminen
+## PgAdmin4 pääkäyttäjän salasanan määritteleminen
 
-PgAdmin4:n salasana jouduttiin määrittelemään asennuksen jälkeen seuraavalla tavalla :
+PgAdmin4:n pääkäyttäjän, ```postgres```, salasana jouduttiin määrittelemään asennuksen jälkeen seuraavalla tavalla :
 ```
 su
 sudo su - postgres
