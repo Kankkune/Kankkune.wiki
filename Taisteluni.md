@@ -10,7 +10,7 @@ PostgreSQL palvelimen käyttöjärjestelmän asennus. Käyttöjärjestelmäksi v
 |super user password|Q2werty|
 |User full name|Kankkunen|
 |User password|Q2werty|
-|Desktop enviroment|Gnome|
+|Desktop enviroment|KDE|
 
 ## VMWare tools
 VMWare Tools -asennus ei onnistu Debian 10.2 versioon puuttuvien kirjastojen takia. Tästä syystä asennettiin open VM Tools.
