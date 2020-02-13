@@ -42,7 +42,14 @@ PgAdmin4:n asennusta varten tuli asentaa asentaa sertifikaatti seuraavalla taval
 su
 apt-get install curl ca-certificates gnupg
 curl https://www.postgresql.org/media/keys/ACCC4CF8.asc | apt-key add -
+```
+Lisäyksen jälkeen muokattiin `pgd-list`-tiedostoa komennolla
+```
 nano /etc/apt/sources.list.d/pgdg.list
+```
+Tiedostoon lisättiin rivi 
+```
+deb http://apt.postgresql.org/pub/repos/apt/ buster-pgdg main
 ```
 Tämän jälkeen seuraavan vaiheen onnistumiseksi, tuli suorittaa seuraavat komennot:
 
