@@ -34,9 +34,10 @@ su
 apt-get install postgresql-11
 ```
 
-## PgAdmin4 asennus
+## PgAdmin4 pääkäyttötyökalu
+Koneeseen asennettiin PgAdmin 4 sekä apache 2 web-palvelin
 
-PgAdmin4:n asennusta varten tuli asentaa asentaa sertifikaatti seuraavalla tavalla:
+Asennusksessa otettiin käyttöön erillinen repositorio ja siihen liittyvä salausavain:
 
 ```
 su
