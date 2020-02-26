@@ -69,3 +69,23 @@ PgAdmin4:n pääkäyttäjän, ```postgres```, salasana jouduttiin määrittelem�
 su
 sudo su - postgres
 psgl -c "alter user postgres with password 'StrongPassword'"
+```
+## Webmin:in asennus
+Webmin, eli palvelimen hallintatyökalu.
+Asennus suoritettiin APT-asennuksena, joka tehtiin seuraavasti:
+Aloitimme asennuksen lisäämällä `/etc/apt/sources.list` tiedostoa lisäämällä siihen rivi:
+`deb https://download.webmin.com/download/repository sarge contrib`
+
+Tämän jälkeen noudettiin ja asennettiin GPG-avain, jolla repositorio on on allekirjoitettu, seuraavilla komennoilla :
+```
+cd /root
+wget https://download.webmin.com/jcameron-key.asc
+apt-key add jcameron-key.asc
+You will now be able to install with the commands :
+apt-get install apt-transport-https
+apt-get update
+apt-get install webmin
+```
+Tämän jälkeen tarkistimme päivitykset komennolla `apt-get update `, jonka jälkeen järjestelmä uudelleen käynnistettiin.
+
+Ohjelmisto kuuntelee TCP-porttia 10000. Liikenne tapahtuu HTTPS-protokollalla.
