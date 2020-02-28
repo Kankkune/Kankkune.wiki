@@ -44,6 +44,7 @@ Tarvittavat ominaisuudet
 - yksittäisen rivin korjaus / poistaminen
 - päätetyn laskun avaaminen ja korjaus
 - laskun mitätöinti / palautus
+- Asiakasnäyttö
 - juokseva yksilöivä numero laskulle muodossa yyyy/mm/dd-nnnn (nnnn = järjestysnumero) (2020/02/13-0001)
     - Oletusarvoksi saman päivän aikana päätetyille ja haetuille laskuille tulee riittää vain järjestysnumero, vanhemmat haetaan koko numerolla
 - jos 9999 laskua ei riitä päivää kohden, lisätään tunnisteen perään merkki A, B jne.
@@ -64,7 +65,7 @@ Tarvittavat ominaisuudet
 
 ### Muita tarvittavia toimintoja
 - Hintaryhmät
-- Prosentuaalienn alennus
+- Prosentuaalinen alennus
 - tuotteiden ryhmittäminen
 - ryhmien sisäiset ryhmitykset (Oluet -> Tuontioluet -> Belgialaiset)
 - Tuotehaku
