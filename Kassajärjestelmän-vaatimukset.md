@@ -29,6 +29,7 @@ Tarvittavat ominaisuudet
 - raportointi.
 - Puolivuosi-ilmoituksen tietojen haku
      - Oluen myynti, muiden alkoholituotteiden myynti, tehdyt tunnit, työntekijöiden määrä etc
+- Myyntipäivän päättymisen säätäminen aukioloaikojen mukaan
 
 
 ### Myyntityössä tarvittavat toiminnot
