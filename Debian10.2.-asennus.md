@@ -42,7 +42,11 @@ etc/postgresql/11/main/pg_hba.conf tiedostoon lisättiin seuraavat kaksi riviä
 # Allow local area network connections to all databases
 host	all		all		192.168.222.0/24	md5
 ```
+Palvelimen varsinainen verkkokortti otetaan käyttöön `postgresql.conf` -tiedostossa. Jakelun versiossa ainoastaan loopback-osoite on käytetössä. Tiedostoon lisätään rivi, jolla palvelin saadaan kuuntelemaan kaikkia verkkokortteja.
 
+```
+listen_addresses = '*'
+```
 
 ## PgAdmin4 pääkäyttötyökalu
 Koneeseen asennettiin PgAdmin 4 sekä apache 2 web-palvelin
