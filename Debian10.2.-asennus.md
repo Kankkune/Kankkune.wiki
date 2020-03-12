@@ -34,6 +34,11 @@ su
 apt-get install postgresql-11
 ```
 
+## Asennushakemistot
+Tietokantapalvelimen asennushakemisto on ``` usr/share/postgresql/11/ ```
+
+
+
 ## PgAdmin4 pääkäyttötyökalu
 Koneeseen asennettiin PgAdmin 4 sekä apache 2 web-palvelin
 
