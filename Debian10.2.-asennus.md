@@ -89,3 +89,11 @@ apt-get install webmin
 Tämän jälkeen tarkistimme päivitykset komennolla `apt-get update `, jonka jälkeen järjestelmä uudelleen käynnistettiin.
 
 Ohjelmisto kuuntelee TCP-porttia 10000. Liikenne tapahtuu HTTPS-protokollalla.
+
+## PostGIS-paikkatietolaajennus
+Paikkatietokyselyjen ja funktioiden käyttö edellyttää PostGIS-laajennuksen asentamisen.
+
+```
+apt-get update
+apt-get install postgis postgresql-11-postgis-2.5
+```
