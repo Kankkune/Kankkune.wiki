@@ -40,7 +40,7 @@ Tietokantapalvelimen asennushakemisto on ``` usr/share/postgresql/11/ ```
 etc/postgresql/11/main/pg_hba.conf tiedostoon lisättiin seuraavat kaksi riviä
 ```
 # Allow local area network connections to all databases
-host	all				all				192.168.222.0/24		md5
+host	all		all		192.168.222.0/24	md5
 ```
 
 
