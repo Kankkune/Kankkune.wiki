@@ -82,7 +82,7 @@ PgAdmin4:n pääkäyttäjän, ```postgres```, salasana jouduttiin määrittelem�
 ```
 su
 sudo su - postgres
-psgl -c "alter user postgres with password 'StrongPassword'"
+psql -c "alter user postgres with password 'StrongPassword'"
 ```
 ## Webmin:in asennus
 Webmin, eli palvelimen hallintatyökalu.
